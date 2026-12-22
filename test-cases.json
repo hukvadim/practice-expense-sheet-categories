@@ -1,0 +1,52 @@
+{
+  "expected_month_totals": {
+    "2026-11": 20800,
+    "2026-12": 22050
+  },
+  "boundary_records": [
+    "X01",
+    "X06",
+    "X07",
+    "X12"
+  ],
+  "expected_limit_alerts": {
+    "2026-11": [
+      "Реклама"
+    ],
+    "2026-12": [
+      "Софт"
+    ]
+  },
+  "invalid_records": [
+    {
+      "id": "X99",
+      "date": "invalid",
+      "category": "Реклама",
+      "amount": 100
+    },
+    {
+      "id": "X98",
+      "date": "2026-12-15",
+      "category": "Невідомо",
+      "amount": 100
+    },
+    {
+      "id": "X97",
+      "date": "2026-12-15",
+      "category": "Софт",
+      "amount": 0
+    },
+    {
+      "id": "X96",
+      "date": "2026-12-15",
+      "category": "Софт",
+      "amount": -1
+    },
+    {
+      "id": "X12",
+      "date": "2026-12-31",
+      "category": "Інше",
+      "amount": 350
+    }
+  ]
+}
